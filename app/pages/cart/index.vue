@@ -1,0 +1,3 @@
+<template>
+    Cart page
+</template>
